@@ -1,0 +1,15 @@
+# Model files
+*.pkl
+*.h5
+*.joblib
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+venv/
